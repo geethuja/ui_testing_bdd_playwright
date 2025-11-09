@@ -1,0 +1,27 @@
+{
+  "name": "ui_testing_bdd_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geethuja/ui_testing_bdd_playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/geethuja/ui_testing_bdd_playwright/issues"
+  },
+  "homepage": "https://github.com/geethuja/ui_testing_bdd_playwright#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "ts-node": "^10.9.2"
+  },
+  "scripts":{
+    "test":"cucumber-js test"
+  }
+}
